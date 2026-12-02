@@ -979,11 +979,23 @@ function divMarker(coordinates,html,cls,size,options={}){
   });
 }
 const neighborhoodLabelPriority = {river:1,lake:1,park:2,station:2,arterial:3,street:4};
+function labelOverlaps(placed,point,halfWidth){
+  return placed.some(other=>Math.abs(other.point.x-point.x)<other.halfWidth+halfWidth+9 &&
+    Math.abs(other.point.y-point.y)<22);
+}
 function drawOverviewLabels(){
+  const bounds=map.getBounds();
+  const placed=[];
   for(const label of basemap.labels){
     if(map.getZoom()<11 && label.category==='water') continue;
+    const position=toLatLng(label.coordinates);
+    if(!bounds.contains(position)) continue;
+    const point=map.latLngToContainerPoint(position);
+    const halfWidth=label.name.length*6;
+    if(labelOverlaps(placed,point,halfWidth)) continue;
     const text=make('span',label.name,label.category==='water'?'river-label':'');
     divMarker(label.coordinates,text,'map-label',[66,18],{zIndexOffset:-1000}).addTo(labels);
+    placed.push({point,halfWidth});
   }
 }
 function drawNeighborhoodLabels(){
@@ -1013,8 +1025,7 @@ function drawNeighborhoodLabels(){
   const usedNames=new Set();
   for(const {label,point,halfWidth} of candidates){
     if(usedNames.has(label.name)) continue;
-    if(placed.some(other=>Math.abs(other.point.x-point.x)<other.halfWidth+halfWidth+9 &&
-        Math.abs(other.point.y-point.y)<22)) continue;
+    if(labelOverlaps(placed,point,halfWidth)) continue;
     const text=make('span',label.name,label.category+'-label');
     divMarker(label.coordinates,text,'map-label neighborhood-label',[halfWidth*2,18],{zIndexOffset:-1000}).addTo(labels);
     usedNames.add(label.name);
