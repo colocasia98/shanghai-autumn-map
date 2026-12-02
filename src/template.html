@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上海周末赏叶地图 · 2026</title>
+<!--
+__LEAFLET_LICENSE__
+-->
+<style>__LEAFLET_CSS__</style>
+<style>
+:root{color-scheme:light;--ink:#26281f;--muted:#5d6153;--paper:#fcfcf7;--edge:#dddcd1;--rust:#9d3919;--pale:#f7e6d4;--green:#e7ede3}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}a{color:#843517;text-underline-offset:3px}button:focus-visible,a:focus-visible{outline:2px solid #8e421d;outline-offset:3px}
+header{padding:14px 22px;border-bottom:1px solid var(--edge)}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(21px,3vw,32px);letter-spacing:-.045em;line-height:1.1}
+.header-meta{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:13px;color:var(--muted);margin-top:4px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(350px,415px);min-height:0}
+#map-panel{display:flex;flex-direction:column;min-width:0;min-height:0;background:#f0f0e7}
+#map-canvas{position:relative;flex:1;min-height:0}
+#photo-routes[hidden]{display:none}
+#photo-routes{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--edge);background:var(--paper)}
+#photo-routes>span{font-size:13px;color:var(--muted);white-space:nowrap}
+#route-buttons{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:6px;flex:1;min-width:0}
+#route-buttons button{display:block;min-width:0;min-height:40px;padding:6px 3px;white-space:nowrap;border:1px solid var(--edge);border-radius:6px;background:white;color:#743a23;font-size:13px;font-weight:600}
+#route-buttons button:hover,#route-buttons button[aria-pressed=true]{background:var(--pale);border-color:#ac6447}
+#map{width:100%;height:100%;background:#f2f1e8}
+.leaflet-container{font-family:inherit}
+#detail{overflow:auto;border-left:1px solid var(--edge);padding:18px;scrollbar-gutter:stable}
+#map-top{position:absolute;z-index:550;top:10px;left:50px;right:9px;display:flex;gap:6px;justify-content:flex-end;pointer-events:none}
+#map-top button{pointer-events:auto;background:var(--paper);border:1px solid #c2c3b6;border-radius:6px;padding:7px 11px;font-size:13px;line-height:1.2;min-height:38px}
+#legend{display:flex;flex-wrap:wrap;gap:4px 12px;position:absolute;left:10px;bottom:28px;z-index:550;background:var(--paper);padding:6px 8px;border:1px solid var(--edge);border-radius:6px;font-size:12px;max-width:calc(100% - 22px)}
+#legend>span{white-space:nowrap}
+#legend i{display:inline-block;width:16px;height:4px;vertical-align:3px;margin-right:5px;border-radius:2px;background:currentColor}
+#legend .dashed{border-radius:0;background:linear-gradient(90deg,currentColor 38%,transparent 38% 62%,currentColor 62%)}
+.map-label{background:none;border:0}
+.map-label span{display:block;white-space:nowrap;text-align:center;color:#535b50;font-size:12px;text-shadow:0 0 3px white,0 0 3px white,0 0 3px white}
+.map-label .river-label{color:#386d79;font-size:11px;letter-spacing:2px}
+.neighborhood-label span{font-size:11px;color:#575346}
+.neighborhood-label .arterial-label{font-weight:600}
+.neighborhood-label .selected-road-label{color:#813519;font-weight:700}
+.neighborhood-label .river-label,.neighborhood-label .lake-label{color:#2e6071;letter-spacing:0}
+.neighborhood-label .park-label{color:#49633d}
+.neighborhood-label .station-label{color:#4d5677}
+.spot-icon{border:2px solid white;border-radius:50%;background:#303b2f;box-shadow:0 1px 4px #2225}
+.detail-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.detail-top p{font-size:13px;color:var(--muted)}
+#detail h2{font-size:27px;line-height:1.17;letter-spacing:-.025em}
+.description{margin:6px 0 13px;color:#45483a}
+#photo-block{margin:13px 0 0}
+.photo{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:9px;background:#e9e7dc}
+.photo-unavailable{padding:15px;background:#eeeee5;border-radius:8px}
+figure figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.photo-tabs{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.photo-tabs button{padding:5px 9px;min-height:36px;border:1px solid var(--edge);border-radius:6px;background:white;font-size:13px}
+.photo-tabs button[aria-pressed=true]{border-color:#a55a3b;background:var(--pale)}
+section.card-section{border-top:1px solid var(--edge);margin-top:14px;padding-top:13px}
+.card-section h3{font-size:17px;margin-bottom:6px}
+.spots{display:grid;gap:3px}
+.spot{padding:7px 0}
+.spot-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:4px;font-size:13px}
+.spot-actions button,.spot-actions a{display:inline-flex;align-items:center;min-height:32px}
+.spot-actions button{border:1px solid var(--edge);border-radius:6px;background:white;padding:4px 8px}
+.spot-actions button[aria-pressed=true]{border-color:#ac6447;background:var(--pale)}
+.spot strong{display:block;font-size:15px;line-height:1.4}
+.spot small,#nearby p,#visit p{font-size:14px;color:var(--muted);display:block}
+#visit p+p{margin-top:4px}
+#visit a.nav{display:inline-flex;min-height:40px;align-items:center;background:#78371e;color:white;border-radius:6px;text-decoration:none;padding:7px 12px;margin-top:10px}
+#visit a.link{margin-left:9px;font-size:13px}
+.details-footer{margin-top:15px;font-size:12px;color:var(--muted)}
+#date-status{margin-top:7px;font-size:13px;color:#713e25}
+@media(min-width:761px){
+ body{display:grid;grid-template-rows:auto minmax(0,1fr);height:100dvh}
+}
+@media(max-width:760px){
+ header{padding:10px 12px}
+ h1{font-size:clamp(17px,5vw,25px)}
+ .header-meta{font-size:11px}
+ main{display:flex;flex-direction:column;min-height:0;height:auto}
+ #map-panel{height:auto}
+ #map-canvas{height:51dvh;min-height:310px;flex:none}
+ #photo-routes{display:block;padding:7px 12px}
+ #photo-routes>span{display:block;margin-bottom:5px}
+ #route-buttons button{min-height:44px}
+ #detail{overflow:visible;border-left:0;border-top:1px solid var(--edge);padding:13px 14px 20px;scroll-margin-top:4px}
+ #detail h2{font-size:24px}
+ .photo{max-height:360px}
+ #map-top button{font-size:12px;min-height:34px;padding:6px 8px}
+}
+@media(max-width:490px){
+ #route-buttons{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>上海周末赏叶地图</h1>
+  <p class="header-meta"><span id="count"></span><span id="schedule" aria-live="polite"></span></p>
+</header>
+<main>
+<section id="map-panel" aria-label="上海落叶景观道">
+  <nav id="photo-routes" aria-label="有实拍的路线">
+    <span aria-hidden="true">实拍路线</span>
+    <div id="route-buttons"></div>
+  </nav>
+  <div id="map-canvas">
+  <div id="map" aria-label="可放大和移动的上海道路地图"></div>
+  <div id="map-top"><button type="button" id="core">市区</button><button type="button" id="reset">全市</button></div>
+  <div id="legend" aria-label="地图图例"></div>
+  </div>
+</section>
+<article id="detail" aria-labelledby="road-name">
+  <div class="detail-top"><p id="area"></p></div>
+  <h2 id="road-name"></h2>
+  <p id="date-status"></p>
+  <p id="description" class="description"></p>
+  <div id="photo-block"></div>
+  <section class="card-section" id="spots-section" hidden><h3>站在哪里拍</h3><div class="spots" id="spots"></div></section>
+  <section class="card-section" id="nearby-section" hidden><h3>拍完顺路走</h3><div id="nearby"></div></section>
+  <section class="card-section" aria-label="到访信息" id="visit"></section>
+  <div class="details-footer">计划日期可能随天气调整。照片以图注的时间为准。<br><a href="https://kandian.sina.cn/article_2539961154_9764bb4201902lvoy.html" target="_blank" rel="noopener">上海发布 · 年度公告</a> · <a href="https://github.com/hujiulong/gcoord">区界资料</a></div>
+</article>
+</main>
+<script>__LEAFLET_JS__</script>
+<script type="application/json" id="data">__FEATURES__</script>
+<script type="application/json" id="basemap">__BASEMAP__</script>
+<script type="application/json" id="guide">__GUIDE__</script>
+<script>
+__APP__
+</script>
+</body>
+</html>

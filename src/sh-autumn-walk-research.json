@@ -1,0 +1,408 @@
+{
+  "checkedAt": "2026-12-02",
+  "weekend": [
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "photoNote": "pubDate 是资料发布日。未明确拍摄日不应显示为同日拍摄。photo.url 是已核出处的图片链接，展用受限时只链接 sourceUrl。",
+  "coordinateNote": "point 为 [经度,纬度]、WGS84；只给经测绘/道路端点证实的坐标。其余点按 navUrl 精确地址导航。minutes 是含停拍的编辑预留时间，非导航实时耗时。",
+  "outings": [
+    {
+      "roadIds": [
+        1
+      ],
+      "title": "局门路 · 金色银杏与红砖",
+      "area": "黄浦五里桥",
+      "time": "预留 30–45 分钟",
+      "highlights": "先看五里桥路至瞿溪路这段。沿人行道拍银杏和红砖墙，想换角度再上 8 号桥 3 楼。",
+      "steps": [
+        "地铁 13 号线世博会博物馆站",
+        "局门路×五里桥路",
+        "8 号桥 3 期银杏露台",
+        "瞿溪路附近银杏街景"
+      ],
+      "start": {
+        "name": "局门路×五里桥路",
+        "point": [
+          121.47741,
+          31.20568
+        ],
+        "query": "局门路五里桥路交叉口",
+        "navUrl": "https://uri.amap.com/search?keyword=%E5%B1%80%E9%97%A8%E8%B7%AF%E4%BA%94%E9%87%8C%E6%A1%A5%E8%B7%AF%E4%BA%A4%E5%8F%89%E5%8F%A3&city=310000&view=map&src=shanghai-autumn"
+      },
+      "spots": [
+        {
+          "name": "8 号桥 3 期银杏露台",
+          "address": "局门路 550 号，3 楼",
+          "query": "8号桥3期 局门路550号",
+          "note": "从露台向街面俯拍，银杏树冠和红砖厂房可以同框。露台能否进入以现场为准。",
+          "sourceUrl": "https://www.shobserver.cn/sgh/detail?id=4102278",
+          "navUrl": "https://uri.amap.com/search?keyword=8%E5%8F%B7%E6%A1%A53%E6%9C%9F%20%E5%B1%80%E9%97%A8%E8%B7%AF550%E5%8F%B7&city=310000&view=map&src=shanghai-autumn"
+        },
+        {
+          "name": "五里桥饭店门前",
+          "address": "局门路靠五里桥路一带",
+          "query": "五里桥饭店 黄浦局门路",
+          "note": "在人行道仰拍银杏树冠，再换低角度带进红砖墙。",
+          "sourceUrl": "https://www.shobserver.cn/sgh/detail?id=4102278",
+          "navUrl": "https://uri.amap.com/search?keyword=%E4%BA%94%E9%87%8C%E6%A1%A5%E9%A5%AD%E5%BA%97%20%E9%BB%84%E6%B5%A6%E5%B1%80%E9%97%A8%E8%B7%AF&city=310000&view=map&src=shanghai-autumn"
+        },
+        {
+          "name": "汝南街彩绘墙",
+          "address": "局门路旁汝南街",
+          "query": "汝南街局门路",
+          "note": "顺路拍涂鸦墙和街巷细节。",
+          "sourceUrl": "https://whlyj.sh.gov.cn/gqfc/20251204/8d142e1efbb240d1b92fec7d7f13d4ae.html",
+          "navUrl": "https://uri.amap.com/search?keyword=%E6%B1%9D%E5%8D%97%E8%A1%97%E5%B1%80%E9%97%A8%E8%B7%AF&city=310000&view=map&src=shanghai-autumn"
+        }
+      ],
+      "photos": [
+        {
+          "label": "银杏与沿街店招",
+          "kind": "同季实拍报道",
+          "pubDate": "2026-11-27",
+          "credit": "黄浦融媒 · 高磊",
+          "url": "https://sghimages.shobserver.cn/img/sgh/20261127/5Zuv3x4uW2/30394a6fcf7b46749193cebe4c487d67.jpg",
+          "sourceUrl": "https://www.shobserver.cn/sgh/detail?id=4102278",
+          "file": "jumen-ginkgo.jpg"
+        },
+        {
+          "label": "银杏与工业风街景",
+          "kind": "同季实拍报道",
+          "pubDate": "2026-11-27",
+          "credit": "黄浦融媒 · 高磊",
+          "url": "https://sghimages.shobserver.cn/img/sgh/20261127/4EIusXw2JU/5523458ea4d249a2a511d9c2eab7ef64.jpg",
+          "sourceUrl": "https://www.shobserver.cn/sgh/detail?id=4102278",
+          "file": "jumen-street.jpg"
+        }
+      ],
+      "observation": {
+        "date": "2026-12-01",
+        "text": "上观报道当时局门路银杏已进入最佳观赏期，地面落叶还不多。",
+        "sourceUrl": "https://www.shobserver.cn/sgh/detail?id=4104219"
+      }
+    },
+    {
+      "roadIds": [
+        7
+      ],
+      "title": "巨鹿路 · 梧桐与老洋房",
+      "area": "静安巨富长",
+      "time": "预留 35–55 分钟",
+      "highlights": "常熟路走到富民路约 400 米，老洋房和梧桐是主景，想继续逛就在富民路转向长乐路。",
+      "steps": [
+        "地铁 1 / 7 号线常熟路站",
+        "巨鹿路×常熟路",
+        "景华新邨 820 弄门洞外",
+        "富民路口街角游园",
+        "富民路 → 长乐路"
+      ],
+      "start": {
+        "name": "巨鹿路×常熟路",
+        "point": [
+          121.44267,
+          31.2198
+        ],
+        "query": "巨鹿路常熟路交叉口",
+        "navUrl": "https://uri.amap.com/search?keyword=%E5%B7%A8%E9%B9%BF%E8%B7%AF%E5%B8%B8%E7%86%9F%E8%B7%AF%E4%BA%A4%E5%8F%89%E5%8F%A3&city=310000&view=map&src=shanghai-autumn"
+      },
+      "spots": [
+        {
+          "name": "富民路口街角游园",
+          "address": "巨鹿路与富民路交叉口",
+          "point": [
+            121.44613,
+            31.22179
+          ],
+          "query": "巨鹿路富民路交叉口",
+          "note": "找马赛克圆拱门和复古座椅，可把拱门和树影拍进一张。",
+          "sourceUrl": "https://m.thepaper.cn/newsDetail_forward_27523685",
+          "navUrl": "https://uri.amap.com/search?keyword=%E5%B7%A8%E9%B9%BF%E8%B7%AF%E5%AF%8C%E6%B0%91%E8%B7%AF%E4%BA%A4%E5%8F%89%E5%8F%A3&city=310000&view=map&src=shanghai-autumn"
+        },
+        {
+          "name": "景华新邨门洞与画墙",
+          "address": "巨鹿路 820 弄门外及街对面",
+          "query": "景华新邨 巨鹿路820弄",
+          "note": "可拍朱屺瞻题写的门额，以及对面变电站墙上的画作。",
+          "sourceUrl": "https://m.thepaper.cn/newsDetail_forward_27523685",
+          "navUrl": "https://uri.amap.com/search?keyword=%E6%99%AF%E5%8D%8E%E6%96%B0%E9%82%A8%20%E5%B7%A8%E9%B9%BF%E8%B7%AF820%E5%BC%84&city=310000&view=map&src=shanghai-autumn"
+        }
+      ],
+      "photos": [
+        {
+          "label": "巨鹿路落叶街景",
+          "kind": "往年落叶参考",
+          "pubDate": "2026-12-01",
+          "credit": "静安融媒媒资库",
+          "url": "https://sghimages.shobserver.cn/img/sgh/20261201/cdLCnlTOUQ/8983a91ef56649efa580ebfc822d44ea.jpg",
+          "sourceUrl": "https://www.shobserver.cn/sgh/detail?id=4104338",
+          "file": "julu-leaves.jpg"
+        },
+        {
+          "label": "巨鹿路路段实景",
+          "kind": "往年落叶参考",
+          "pubDate": "2026-12-01",
+          "credit": "静安融媒媒资库",
+          "url": "https://sghimages.shobserver.cn/img/sgh/20261201/xa3ri26VhC/30912f45aec546f7a0a39f021b97f6ba.png",
+          "sourceUrl": "https://www.shobserver.cn/sgh/detail?id=4104338",
+          "file": "julu-street.jpg"
+        }
+      ]
+    },
+    {
+      "roadIds": [
+        6
+      ],
+      "title": "安亭路 · 乌桕与洋房",
+      "area": "徐汇衡复",
+      "time": "预留 25–45 分钟",
+      "highlights": "今年新增的乌桕路段只有约 300 米，适合慢走看近代建筑；继续沿建国西路随意逛一段。",
+      "steps": [
+        "地铁 1 号线衡山路站",
+        "安亭路×永嘉路",
+        "安亭公寓与安亭别墅",
+        "安亭路×建国西路"
+      ],
+      "start": {
+        "name": "安亭路×永嘉路",
+        "point": [
+          121.44298,
+          31.20603
+        ],
+        "query": "安亭路永嘉路交叉口",
+        "navUrl": "https://uri.amap.com/search?keyword=%E5%AE%89%E4%BA%AD%E8%B7%AF%E6%B0%B8%E5%98%89%E8%B7%AF%E4%BA%A4%E5%8F%89%E5%8F%A3&city=310000&view=map&src=shanghai-autumn"
+      },
+      "spots": [
+        {
+          "name": "安亭公寓外立面",
+          "address": "安亭路 43 号",
+          "query": "安亭公寓 安亭路43号",
+          "note": "在人行道拍深褐砖墙和层叠窗线。这是居民楼，停在门外即可。",
+          "sourceUrl": "https://www.shobserver.cn/sgh/detail?id=1739812",
+          "navUrl": "https://uri.amap.com/search?keyword=%E5%AE%89%E4%BA%AD%E5%85%AC%E5%AF%93%20%E5%AE%89%E4%BA%AD%E8%B7%AF43%E5%8F%B7&city=310000&view=map&src=shanghai-autumn"
+        },
+        {
+          "name": "安亭别墅外立面",
+          "address": "安亭路 46 号",
+          "query": "安亭别墅·花园酒店",
+          "note": "从路边找角度带进西班牙风格转角塔楼和秋树。",
+          "sourceUrl": "https://www.shobserver.cn/sgh/detail?id=1739812",
+          "navUrl": "https://uri.amap.com/search?keyword=%E5%AE%89%E4%BA%AD%E5%88%AB%E5%A2%85%C2%B7%E8%8A%B1%E5%9B%AD%E9%85%92%E5%BA%97&city=310000&view=map&src=shanghai-autumn"
+        }
+      ],
+      "photos": [
+        {
+          "label": "安亭公寓外立面",
+          "kind": "建筑街景参考",
+          "pubDate": "2026-04-24",
+          "credit": "上海住建委／上观新闻",
+          "url": "https://sghimages.shobserver.com/img/catch/2026/04/24/0754d1cc-e388-4ffb-ad54-d75e33ed7f12.jpg",
+          "sourceUrl": "https://www.shobserver.cn/sgh/detail?id=1739812",
+          "file": "anting-apartment.jpg"
+        }
+      ],
+      "observation": {
+        "date": "2026-12-01",
+        "text": "绿化市容部门公布今年新增安亭路，树种为乌桕。",
+        "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34604387"
+      }
+    },
+    {
+      "roadIds": [
+        2
+      ],
+      "title": "思南路 · 洋房、书局和公园",
+      "area": "黄浦思南",
+      "time": "预留 40–65 分钟",
+      "highlights": "看完思南路的梧桐，回到复兴中路把老洋房、书局和复兴公园串起来。",
+      "steps": [
+        "思南路×建国中路",
+        "撑着梧桐的思南路",
+        "思南书局",
+        "思南公馆街区",
+        "复兴公园"
+      ],
+      "start": {
+        "name": "思南路×建国中路",
+        "point": [
+          121.46564,
+          31.21185
+        ],
+        "query": "思南路建国中路交叉口",
+        "navUrl": "https://uri.amap.com/search?keyword=%E6%80%9D%E5%8D%97%E8%B7%AF%E5%BB%BA%E5%9B%BD%E4%B8%AD%E8%B7%AF%E4%BA%A4%E5%8F%89%E5%8F%A3&city=310000&view=map&src=shanghai-autumn"
+      },
+      "spots": [
+        {
+          "name": "思南公馆街区入口",
+          "address": "复兴中路 523 号",
+          "query": "思南公馆 复兴中路523号",
+          "note": "从入口拍洋房轮廓、红砖与树影，也可沿开放内街多走几步。",
+          "sourceUrl": "https://whlyj.sh.gov.cn/gqfc/20260814/37bdc2f8fb3b4f88a6fed2e03975712e.html",
+          "navUrl": "https://uri.amap.com/search?keyword=%E6%80%9D%E5%8D%97%E5%85%AC%E9%A6%86%20%E5%A4%8D%E5%85%B4%E4%B8%AD%E8%B7%AF523%E5%8F%B7&city=310000&view=map&src=shanghai-autumn"
+        },
+        {
+          "name": "思南书局",
+          "address": "复兴中路 517 号",
+          "query": "思南书局 复兴中路517号",
+          "note": "可拍街面建筑，也适合顺路歇脚。",
+          "sourceUrl": "https://whlyj.sh.gov.cn/gqfc/20260814/37bdc2f8fb3b4f88a6fed2e03975712e.html",
+          "navUrl": "https://uri.amap.com/search?keyword=%E6%80%9D%E5%8D%97%E4%B9%A6%E5%B1%80%20%E5%A4%8D%E5%85%B4%E4%B8%AD%E8%B7%AF517%E5%8F%B7&city=310000&view=map&src=shanghai-autumn"
+        }
+      ],
+      "photos": [
+        {
+          "label": "思南公馆秋景",
+          "kind": "往年秋景参考",
+          "pubDate": "2025-12-04",
+          "credit": "上海黄浦／上海市文化和旅游局",
+          "url": "https://whlyj.sh.gov.cn/cmsres/af/afd4ee24ff024f6bab787fe573aadbdc/a87ff679a2f3e71d9181a67b7542122c.png",
+          "sourceUrl": "https://whlyj.sh.gov.cn/gqfc/20251204/8d142e1efbb240d1b92fec7d7f13d4ae.html",
+          "file": "sinan-mansions.jpg"
+        },
+        {
+          "label": "思南路落叶与老洋房",
+          "kind": "往年落叶参考",
+          "pubDate": "2025-12-07",
+          "credit": "上海发布",
+          "url": "https://n.sinaimg.cn/sinakd20251207s/19/w1080h1339/20251207/ed95-d1c935662354deaf27e36906904842e1.jpg",
+          "sourceUrl": "https://finance.sina.com.cn/jjxw/2025-12-07/doc-infzynqf3362004.shtml"
+        },
+        {
+          "label": "思南公馆街区",
+          "kind": "往年街景参考",
+          "pubDate": "2025-12-07",
+          "credit": "上海发布",
+          "url": "https://n.sinaimg.cn/sinakd20251207s/200/w1080h720/20251207/465e-5b6430fb53f95e41c29f93a002440ded.jpg",
+          "sourceUrl": "https://finance.sina.com.cn/jjxw/2025-12-07/doc-infzynqf3362004.shtml"
+        }
+      ]
+    },
+    {
+      "roadIds": [
+        20
+      ],
+      "title": "罗芬路 · 银杏与美兰湖",
+      "area": "宝山罗店",
+      "time": "预留 35–60 分钟",
+      "highlights": "从美兰湖路一端沿罗芬路西侧人行道走，拍完银杏，再到湖边散步。",
+      "steps": [
+        "地铁 7 号线美兰湖站",
+        "罗芬路×美兰湖路",
+        "罗芬路西侧银杏带",
+        "美兰湖国际会议中心外"
+      ],
+      "start": {
+        "name": "罗芬路×美兰湖路",
+        "point": [
+          121.35304,
+          31.39915
+        ],
+        "query": "罗芬路美兰湖路交叉口",
+        "navUrl": "https://uri.amap.com/search?keyword=%E7%BD%97%E8%8A%AC%E8%B7%AF%E7%BE%8E%E5%85%B0%E6%B9%96%E8%B7%AF%E4%BA%A4%E5%8F%89%E5%8F%A3&city=310000&view=map&src=shanghai-autumn"
+      },
+      "spots": [
+        {
+          "name": "罗芬路西侧银杏步道",
+          "address": "美兰湖路至国际会议中心段",
+          "point": [
+            121.35202,
+            31.40138
+          ],
+          "pointType": "路段示意点",
+          "query": "罗芬路 美兰湖风情街",
+          "note": "沿西侧人行道找成排银杏，可把对面风情街建筑带入画面。",
+          "sourceUrl": "https://www.shanghai.gov.cn/nw17239/20251205/cb533d52103f45318d76cedc2a71af5e.html",
+          "navUrl": "https://uri.amap.com/search?keyword=%E7%BD%97%E8%8A%AC%E8%B7%AF%20%E7%BE%8E%E5%85%B0%E6%B9%96%E9%A3%8E%E6%83%85%E8%A1%97&city=310000&view=map&src=shanghai-autumn"
+        },
+        {
+          "name": "美兰湖国际会议中心一端",
+          "address": "罗芬路 888 号",
+          "query": "美兰湖国际会议中心 宝山 罗芬路888号",
+          "note": "街道银杏拍完，可顺路换成湖边水面背景。",
+          "sourceUrl": "https://www.shanghai.gov.cn/nw17239/20251112/8e8924ea2d9e4b5f8cd6f9020c6aeb13.html",
+          "navUrl": "https://uri.amap.com/search?keyword=%E7%BE%8E%E5%85%B0%E6%B9%96%E5%9B%BD%E9%99%85%E4%BC%9A%E8%AE%AE%E4%B8%AD%E5%BF%83%20%E5%AE%9D%E5%B1%B1%20%E7%BD%97%E8%8A%AC%E8%B7%AF888%E5%8F%B7&city=310000&view=map&src=shanghai-autumn"
+        }
+      ],
+      "photos": [
+        {
+          "label": "罗芬路银杏带",
+          "kind": "往年落叶参考",
+          "pubDate": "2025-11-12",
+          "credit": "宝山区人民政府",
+          "url": "https://www.shanghai.gov.cn/cmsres/d4/d48449046e3c4e64ba23baecb621df6b/6c96622b541ebf32e6c8e9a22588509c.jpg",
+          "sourceUrl": "https://www.shanghai.gov.cn/nw17239/20251112/8e8924ea2d9e4b5f8cd6f9020c6aeb13.html",
+          "file": "luofen-ginkgo.jpg"
+        },
+        {
+          "label": "罗芬路银杏树冠",
+          "kind": "往年落叶参考",
+          "pubDate": "2025-11-12",
+          "credit": "宝山区人民政府",
+          "url": "https://www.shanghai.gov.cn/cmsres/bf/bf4321236dc94a5d8a14047dfd8b2400/b632b6051beedd06d1d41df3dae4f616.jpg",
+          "sourceUrl": "https://www.shanghai.gov.cn/nw17239/20251112/8e8924ea2d9e4b5f8cd6f9020c6aeb13.html",
+          "file": "luofen-street.jpg"
+        }
+      ]
+    },
+    {
+      "roadIds": [
+        31,
+        34
+      ],
+      "title": "松江老城 · 袜子弄、谷阳南路",
+      "area": "松江老城",
+      "time": "预留 45–70 分钟",
+      "highlights": "两段都在 12 月计划内。沿袜子弄拍通波塘边的秋树，经中山中路串到谷阳南路，余兴可去醉白池。",
+      "steps": [
+        "袜子弄×乐都路",
+        "袜子弄中山中路端",
+        "中山中路往西",
+        "谷阳南路走到松汇中路",
+        "可续走醉白池"
+      ],
+      "start": {
+        "name": "袜子弄×乐都路",
+        "point": [
+          121.23764,
+          31.01589
+        ],
+        "query": "袜子弄乐都路交叉口",
+        "navUrl": "https://uri.amap.com/search?keyword=%E8%A2%9C%E5%AD%90%E5%BC%84%E4%B9%90%E9%83%BD%E8%B7%AF%E4%BA%A4%E5%8F%89%E5%8F%A3&city=310000&view=map&src=shanghai-autumn"
+      },
+      "spots": [
+        {
+          "name": "袜子弄 · 通波塘一侧",
+          "address": "袜子弄，中山中路至乐都路段",
+          "point": [
+            121.237,
+            31.01173
+          ],
+          "pointType": "路段示意点",
+          "query": "松江袜子弄 北内路",
+          "note": "从岸边可通行处拍悬铃木与河边街景，取景以现场视线为准。",
+          "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_9992657",
+          "navUrl": "https://uri.amap.com/search?keyword=%E6%9D%BE%E6%B1%9F%E8%A2%9C%E5%AD%90%E5%BC%84%20%E5%8C%97%E5%86%85%E8%B7%AF&city=310000&view=map&src=shanghai-autumn"
+        },
+        {
+          "name": "醉白池",
+          "address": "松江人民南路 64 号",
+          "query": "上海醉白池公园",
+          "note": "步行加一站，留时间看看江南园林；开放和购票以园方为准。",
+          "sourceUrl": "https://whlyj.sh.gov.cn/4ajjq/20201230/9531932b9d3a4ceca5a4a3656c8e8e36.html",
+          "navUrl": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E9%86%89%E7%99%BD%E6%B1%A0%E5%85%AC%E5%9B%AD&city=310000&view=map&src=shanghai-autumn"
+        }
+      ],
+      "photos": [
+        {
+          "label": "袜子弄悬铃木街景",
+          "kind": "往年落叶参考",
+          "pubDate": "2025-12-06",
+          "credit": "松江融媒 · 宋崇报道",
+          "url": "https://imgpai.thepaper.cn/pphimage/20251206/d2f22d3e-4d5b-4df1-b659-05ccfd59b2b9.jpg",
+          "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_32121580",
+          "file": "wazi-street.jpg"
+        }
+      ]
+    }
+  ]
+}

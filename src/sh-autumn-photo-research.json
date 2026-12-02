@@ -1,0 +1,425 @@
+{
+  "weekend": [
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "notes": "近期报道的发布日期和实拍日期分开。报刊图片提供来源链接；`display: embed` 的共享资源照片按 CC BY-SA 4.0 署名。凡无确切机位照片，用地点名导航；避免将道路资料图误称该机位相同角度或者实时报况。",
+  "stories": [
+    {
+      "id": 1,
+      "name": "局门路",
+      "area": "黄浦五里桥",
+      "tag": "金色银杏 · 红砖老厂房",
+      "teaser": "五里桥路到瞿溪路之间，有连片银杏、红砖墙和工业风街角。",
+      "evidence": "12月1日现场报道显示多处银杏已黄，照片拍摄日期未注明。",
+      "entry": "地铁13号线世博会博物馆站，可向五里桥路方向走",
+      "photos": [
+        {
+          "caption": "局门路街景",
+          "imageUrl": "https://obj.shine.cn/files/2026/12/01/4527d495-260b-4854-9dbd-e2edf30e998b_0.jpg",
+          "source": {
+            "label": "上海市文旅推广网",
+            "url": "https://www1.meet-in-shanghai.net/cn/news/real-shot-this-ginkgo-path-in-the-city-center-has-turned-into-an-oil-painting-444508/",
+            "ref": "turn160652421view0"
+          },
+          "published": "2026-12-01",
+          "label": "近期现场报道 · 拍摄日未注明",
+          "display": "source-link"
+        },
+        {
+          "caption": "局门路银杏",
+          "imageUrl": "https://obj.shine.cn/files/2026/12/01/7b6d6183-c155-4200-9cb5-0f7a95db0a1b_0.jpg",
+          "source": {
+            "label": "上海市文旅推广网",
+            "url": "https://www1.meet-in-shanghai.net/cn/news/real-shot-this-ginkgo-path-in-the-city-center-has-turned-into-an-oil-painting-444508/",
+            "ref": "turn160652421view0"
+          },
+          "published": "2026-12-01",
+          "label": "近期现场报道 · 拍摄日未注明",
+          "display": "source-link"
+        },
+        {
+          "caption": "8号桥三期俯拍参考",
+          "imageUrl": "https://n.sinaimg.cn/sinakd20261130s/693/w640h853/20261130/75a7-769508c2356a1989e2a07b3a3facdaa1.jpg",
+          "source": {
+            "label": "上海黄浦",
+            "url": "https://kandian.sina.cn/article_2557155457_986b188102001c9gt.html",
+            "ref": "turn590701852view0"
+          },
+          "published": "2026-11-30",
+          "label": "机位参考 · 拍摄日未注明",
+          "display": "source-link"
+        }
+      ],
+      "spots": [
+        {
+          "name": "8号桥三期三楼平台",
+          "address": "上海市黄浦区局门路550号8号桥三期",
+          "tip": "从三楼沿局门路向下拍，让银杏树冠、街道纵深与红砖建筑同框。平台以现场开放情况为准。",
+          "source": {
+            "label": "上海黄浦",
+            "url": "https://kandian.sina.cn/article_2557155457_986b188102001c9gt.html",
+            "ref": "turn590701852view0"
+          },
+          "photoIndex": 2
+        },
+        {
+          "name": "汝南街彩绘墙",
+          "address": "上海市黄浦区汝南街彩绘墙",
+          "tip": "到汝南街彩绘墙附近，从人行道找树叶和涂鸦同框的角度。",
+          "source": {
+            "label": "上海黄浦",
+            "url": "https://kandian.sina.cn/article_2557155457_986b188102001c9gt.html",
+            "ref": "turn590701852view0"
+          }
+        }
+      ],
+      "nearby": [
+        {
+          "name": "南园滨江绿地天桥",
+          "address": "上海市黄浦区江滨路与富润路交叉口天桥",
+          "tip": "走去滨江，可在桥上试拍银杏与乌桕。再往江边，可以用卢浦大桥作背景。",
+          "source": {
+            "label": "上海交通",
+            "url": "https://m.online.sh.cn/hot/content/2026-11/29/content_10508484.htm",
+            "ref": "turn169058946search8"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "思南路",
+      "area": "黄浦思南",
+      "tag": "梧桐 · 成排老洋房",
+      "teaser": "从复兴中路往南走，洋房、围墙与梧桐层层叠在一起。",
+      "evidence": "照片用于看街景和建筑，当前叶况待观察。",
+      "entry": "从复兴中路与思南路路口开始走",
+      "photos": [
+        {
+          "caption": "思南公馆往年秋景",
+          "imageUrl": "https://whlyj.sh.gov.cn/cmsres/af/afd4ee24ff024f6bab787fe573aadbdc/a87ff679a2f3e71d9181a67b7542122c.png",
+          "source": {
+            "label": "上海市文化和旅游局",
+            "url": "https://whlyj.sh.gov.cn/gqfc/20251204/8d142e1efbb240d1b92fec7d7f13d4ae.html",
+            "ref": "turn160652421view2"
+          },
+          "published": "2025-12-04",
+          "label": "往年秋景 · 思南公馆",
+          "display": "source-link"
+        },
+        {
+          "caption": "思南公馆老洋房",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Sinan_Mansions_Shanghai.JPG/960px-Sinan_Mansions_Shanghai.JPG",
+          "source": {
+            "label": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Sinan_Mansions_Shanghai.JPG",
+            "ref": "turn703423266view2"
+          },
+          "captured": "2014-12-23",
+          "label": "往年街景",
+          "credit": "Livelikerw",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "display": "embed"
+        }
+      ],
+      "spots": [
+        {
+          "name": "思南公馆入口",
+          "address": "上海市黄浦区复兴中路523号思南公馆",
+          "tip": "进街区从公共步道平视洋房外立面，再抬一点让树冠进入上缘。",
+          "source": {
+            "label": "上海市文化和旅游局",
+            "url": "https://whlyj.sh.gov.cn/gqfc/20251204/8d142e1efbb240d1b92fec7d7f13d4ae.html",
+            "ref": "turn160652421view2"
+          },
+          "photoIndex": 0
+        },
+        {
+          "name": "思南书局总店外侧",
+          "address": "上海市黄浦区复兴中路517号思南书局",
+          "tip": "用洋房门面作前景，从临街一侧拍街景。",
+          "source": {
+            "label": "上海市文化和旅游局",
+            "url": "https://whlyj.sh.gov.cn/gqfc/20260814/37bdc2f8fb3b4f88a6fed2e03975712e.html",
+            "ref": "turn785740195view2"
+          }
+        }
+      ],
+      "nearby": [
+        {
+          "name": "复兴公园",
+          "address": "上海市黄浦区雁荡路105号复兴公园",
+          "tip": "从思南公馆折返复兴中路，再顺到复兴公园。",
+          "source": {
+            "label": "上海市文化和旅游局",
+            "url": "https://whlyj.sh.gov.cn/gqfc/20260814/37bdc2f8fb3b4f88a6fed2e03975712e.html",
+            "ref": "turn785740195view2"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "安亭路",
+      "area": "徐汇衡复",
+      "tag": "乌桕 · 红砖公寓",
+      "teaser": "三百多米的住宅小路，适合慢慢看转角、红瓦与树影。",
+      "evidence": "2026年新入选。现有可署名使用的照片用于看街景；当前乌桕叶况待观察。",
+      "entry": "从永嘉路与安亭路路口进入",
+      "photos": [
+        {
+          "caption": "永嘉路与安亭路交叉口",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/%E6%B0%B8%E5%98%89%E8%B7%AF%E5%AE%89%E4%BA%AD%E8%B7%AF%E5%8F%A3_2.jpg/960px-%E6%B0%B8%E5%98%89%E8%B7%AF%E5%AE%89%E4%BA%AD%E8%B7%AF%E5%8F%A3_2.jpg",
+          "source": {
+            "label": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:永嘉路安亭路口_2.jpg",
+            "ref": "turn512228535view0"
+          },
+          "captured": "2017-08-15",
+          "label": "往年街景",
+          "credit": "Antigng",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "display": "embed"
+        },
+        {
+          "caption": "安亭路43号公寓外立面",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/%E5%AE%89%E4%BA%AD%E5%85%AC%E5%AF%93.jpg/500px-%E5%AE%89%E4%BA%AD%E5%85%AC%E5%AF%93.jpg",
+          "source": {
+            "label": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:安亭公寓.jpg",
+            "ref": "turn308858610view5"
+          },
+          "captured": "2018-02-07",
+          "label": "往年街景",
+          "credit": "Antigng",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "display": "embed"
+        }
+      ],
+      "spots": [
+        {
+          "name": "永嘉路口联排住宅",
+          "address": "上海市徐汇区安亭路2号",
+          "tip": "在人行道上斜拍街角的红砖、红瓦与老虎窗，建筑现为住宅。",
+          "source": {
+            "label": "上观新闻 · 城市印象",
+            "url": "https://www.shobserver.cn/sgh/detail?id=1739812",
+            "ref": "turn953824675view2"
+          },
+          "photoIndex": 0
+        },
+        {
+          "name": "安亭公寓",
+          "address": "上海市徐汇区安亭路43号",
+          "tip": "在人行道上抬角度，取公寓砖面和街树。",
+          "source": {
+            "label": "上观新闻 · 城市印象",
+            "url": "https://www.shobserver.cn/sgh/detail?id=1739812",
+            "ref": "turn953824675view2"
+          },
+          "photoIndex": 1
+        }
+      ],
+      "nearby": [
+        {
+          "name": "安亭别墅外立面",
+          "address": "上海市徐汇区安亭路46号安亭别墅",
+          "tip": "与安亭公寓相邻，可以顺路看西班牙风格的红瓦外观。",
+          "source": {
+            "label": "上观新闻 · 城市印象",
+            "url": "https://www.shobserver.cn/sgh/detail?id=1739812",
+            "ref": "turn953824675view2"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "巨鹿路",
+      "area": "静安巨富长",
+      "tag": "悬铃木 · 洋房与街角店",
+      "teaser": "街树和老洋房适合一起拍，走到富民路后还能接长乐路。",
+      "evidence": "静安2026年指南照片明确标为往年巨鹿路留叶期，当前叶况待观察。",
+      "entry": "常熟路站（1、7号线）或静安寺站（2、7、14号线）",
+      "photos": [
+        {
+          "caption": "往年巨鹿路留叶活动现场",
+          "imageUrl": "https://sghimages.shobserver.cn/img/sgh/20261201/cdLCnlTOUQ/8983a91ef56649efa580ebfc822d44ea.jpg",
+          "source": {
+            "label": "上海静安／上观新闻",
+            "url": "https://www.shobserver.cn/sgh/detail?id=4104338",
+            "ref": "turn160652421view1"
+          },
+          "published": "2026-12-01",
+          "label": "往年落叶季 · 具体年份未注明",
+          "display": "source-link"
+        },
+        {
+          "caption": "常熟路附近巨鹿路住宅",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/%E5%B7%A8%E9%B9%BF%E8%B7%AF868-892%E5%8F%B7%E4%BD%8F%E5%AE%85.jpg/500px-%E5%B7%A8%E9%B9%BF%E8%B7%AF868-892%E5%8F%B7%E4%BD%8F%E5%AE%85.jpg",
+          "source": {
+            "label": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:巨鹿路868-892号住宅.jpg",
+            "ref": "turn590701852view4"
+          },
+          "captured": "2017-08-19",
+          "label": "往年街景",
+          "credit": "Antigng",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "display": "embed"
+        }
+      ],
+      "spots": [
+        {
+          "name": "巨鹿路老洋房一侧",
+          "address": "上海市静安区巨鹿路868号",
+          "tip": "从公共人行道把低层洋房立面和路边悬铃木一起框进来。",
+          "source": {
+            "label": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:巨鹿路868-892号住宅.jpg",
+            "ref": "turn590701852view4"
+          },
+          "photoIndex": 1
+        },
+        {
+          "name": "富民路口 JULU758",
+          "address": "上海市静安区巨鹿路758号JULU758",
+          "tip": "以富民路口为落点，拍完从这里顺着富民路走向长乐路。",
+          "source": {
+            "label": "静安区人民政府",
+            "url": "https://www.jingan.gov.cn/rmtzx/003008/003008006/20250108/9de033cb-0e6b-4643-846b-713a521ecd00.html",
+            "ref": "turn105945285search2"
+          }
+        }
+      ],
+      "nearby": [
+        {
+          "name": "富民路 × 长乐路",
+          "address": "上海市静安区富民路与长乐路交叉口",
+          "tip": "从巨鹿路转向富民路，把「巨富长」串成一段慢走。",
+          "source": {
+            "label": "上海静安／上观新闻",
+            "url": "https://www.shobserver.cn/sgh/detail?id=4104338",
+            "ref": "turn160652421view1"
+          }
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "罗芬路",
+      "area": "宝山美兰湖",
+      "tag": "银杏 · 小镇风情 · 湖景",
+      "teaser": "顺着罗芬路看银杏，转身就能接到湖边。",
+      "evidence": "宝山区政府2025年报道的同路段实景，当前叶况待观察。",
+      "entry": "导航到罗芬路与美兰湖路交会处，沿街走向国际会议中心",
+      "photos": [
+        {
+          "caption": "罗芬路往年银杏",
+          "imageUrl": "https://www.shanghai.gov.cn/cmsres/04/04315a5c833042e18ac0fb620f57cf82/06e2dd6dae32b4ebd06b4260cbe2173b.jpg",
+          "source": {
+            "label": "宝山区人民政府",
+            "url": "https://www.shanghai.gov.cn/nw17239/20251205/cb533d52103f45318d76cedc2a71af5e.html",
+            "ref": "turn246741546view2"
+          },
+          "published": "2025-12-05",
+          "label": "往年同路段 · 2025年报道",
+          "display": "source-link"
+        },
+        {
+          "caption": "美兰湖湖边景观",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/%E7%BE%8E%E5%85%B0%E6%B9%96.jpg/960px-%E7%BE%8E%E5%85%B0%E6%B9%96.jpg",
+          "source": {
+            "label": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:美兰湖.jpg",
+            "ref": "turn703423266view3"
+          },
+          "captured": "2021-05-28",
+          "label": "往年街景",
+          "credit": "Lt2818",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "display": "embed"
+        }
+      ],
+      "spots": [
+        {
+          "name": "罗芬路西侧银杏绿化带",
+          "address": "上海市宝山区罗芬路与美兰湖路交叉口",
+          "tip": "从美兰湖路往国际会议中心走，在罗芬路西侧人行道取银杏与草坪。",
+          "source": {
+            "label": "宝山区人民政府",
+            "url": "https://www.shanghai.gov.cn/nw17239/20251205/cb533d52103f45318d76cedc2a71af5e.html",
+            "ref": "turn246741546view2"
+          },
+          "photoIndex": 0
+        }
+      ],
+      "nearby": [
+        {
+          "name": "美兰湖湖畔",
+          "address": "上海市宝山区美兰湖公园",
+          "tip": "罗芬路拍完，转去湖边取水面与小镇建筑。",
+          "source": {
+            "label": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:美兰湖.jpg",
+            "ref": "turn703423266view3"
+          },
+          "photoIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "袜子弄",
+      "area": "松江老城",
+      "tag": "悬铃木 · 老街 · 河道",
+      "teaser": "窄街、树冠和通波塘，把秋景和松江老城织在一起。",
+      "evidence": "2025年松江融媒曾到袜子弄拍摄，当前叶况待观察。",
+      "entry": "可从乐都路与袜子弄交会处往南走",
+      "photos": [
+        {
+          "caption": "袜子弄往年街景",
+          "imageUrl": "https://imgpai.thepaper.cn/pphimage/20251206/d2f22d3e-4d5b-4df1-b659-05ccfd59b2b9.jpg",
+          "source": {
+            "label": "松江融媒／澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_32121580",
+            "ref": "turn246741546view3"
+          },
+          "published": "2025-12-06",
+          "label": "往年落叶季 · 2025年报道",
+          "display": "source-link"
+        }
+      ],
+      "spots": [
+        {
+          "name": "乐都路口看袜子弄街巷",
+          "address": "上海市松江区袜子弄与乐都路交叉口",
+          "tip": "从路口向南顺着街巷看树冠纵深，在路边取景。",
+          "source": {
+            "label": "松江融媒／澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_32121580",
+            "ref": "turn246741546view3"
+          }
+        }
+      ],
+      "nearby": [
+        {
+          "name": "通波塘旁的老街南端",
+          "address": "上海市松江区袜子弄南端",
+          "tip": "沿袜子弄往南走到街尾，可继续看通波塘与松江老城。",
+          "source": {
+            "label": "松江人文历史资料",
+            "url": "https://k.sina.com.cn/article_7885905269_1d6095d7500101ce34.html",
+            "ref": "turn785740195view0"
+          }
+        }
+      ]
+    }
+  ]
+}
