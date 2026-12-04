@@ -3,6 +3,7 @@ const read = id => JSON.parse($(id).textContent);
 const {features} = read('data');
 const basemap = read('basemap');
 const neighborhoods = basemap.neighborhoods;
+const neighborhoodZoom = 13.5;
 const guide = read('guide');
 const cards = new Map(guide.cards.map(card => [card.id,card]));
 const featuresById = new Map(features.map(feature => [feature.properties.id,feature]));
@@ -146,7 +147,7 @@ function style(p,on){
 for(const f of features){
   const p=f.properties;
   const road=L.geoJSON(f,{style:style(p,false)});
-  road.on('click',()=>choose(p.id));
+  road.on('click',()=>choose(p.id,{focusRoad:map.getZoom()<neighborhoodZoom}));
   road.bindTooltip(p.name);
   layers.set(p.id,road);
   roads.addLayer(road);
@@ -177,6 +178,19 @@ function drawOverviewLabels(){
     placed.push({point,halfWidth});
   }
 }
+function nearestRoutePoint(points,center){
+  let nearest;
+  let distance=Infinity;
+  for(let i=1;i<points.length;i++){
+    const point=L.LineUtil.closestPointOnSegment(center,points[i-1],points[i]);
+    const candidate=center.distanceTo(point);
+    if(candidate<distance){
+      nearest=point;
+      distance=candidate;
+    }
+  }
+  return nearest;
+}
 function drawNeighborhoodLabels(){
   const size=map.getSize();
   const bounds=map.getBounds();
@@ -186,9 +200,10 @@ function drawNeighborhoodLabels(){
   const related=new Set();
   if(selected){
     const {name,start,end}=selected.properties;
-    const line=selected.geometry.coordinates;
     related.add(start).add(end);
-    labelData.unshift({name,category:'selected-road',coordinates:line[Math.floor(line.length/2)]});
+    const points=selected.geometry.coordinates.map(position=>map.latLngToContainerPoint(toLatLng(position)));
+    const {lng,lat}=map.containerPointToLatLng(nearestRoutePoint(points,center));
+    labelData.unshift({name,category:'selected-road',coordinates:[lng,lat]});
   }
   const candidates=[];
   for(const label of labelData){
@@ -213,10 +228,13 @@ function drawNeighborhoodLabels(){
 }
 function drawLabels(){
   labels.clearLayers();
-  if(map.getZoom()>=13.5) map.addLayer(detailBasemap);
-  else map.removeLayer(detailBasemap);
-  if(map.getZoom()>=14.25) drawNeighborhoodLabels();
-  else drawOverviewLabels();
+  if(map.getZoom()>=neighborhoodZoom){
+    map.addLayer(detailBasemap);
+    drawNeighborhoodLabels();
+  }else{
+    map.removeLayer(detailBasemap);
+    drawOverviewLabels();
+  }
 }
 map.on('moveend',drawLabels);
 drawLabels();
@@ -241,8 +259,20 @@ function updateRoadStyles(){
 }
 function focusRoad(id){
   const bounds=layers.get(id).getBounds();
-  const maxZoom=map.getSize().x<540?15:15.5;
-  map.fitBounds(bounds,{padding:[58,80],maxZoom,animate:false});
+  const size=map.getSize();
+  const maxZoom=size.x<540?15:15.5;
+  const zoom=Math.min(maxZoom,map.getBoundsZoom(bounds,false,[116,160]));
+  const topLeft=map.project(bounds.getNorthWest(),zoom);
+  const bottomRight=map.project(bounds.getSouthEast(),zoom);
+  const points=featuresById.get(id).geometry.coordinates.map(position=>map.project(toLatLng(position),zoom));
+  const nearest=nearestRoutePoint(points,topLeft.add(bottomRight).divideBy(2));
+  // Start close to the route without cutting off its endpoints.
+  const available=size.divideBy(2).subtract([24,46]);
+  const center=L.point(
+    Math.max(bottomRight.x-available.x,Math.min(nearest.x,topLeft.x+available.x)),
+    Math.max(bottomRight.y-available.y,Math.min(nearest.y,topLeft.y+available.y))
+  );
+  map.setView(map.unproject(center,zoom),zoom,{animate:false});
 }
 function initialCore(){
   const collection = features.filter(f=>['黄浦','徐汇','长宁','静安','虹口','杨浦','普陀','浦东'].includes(f.properties.district));
